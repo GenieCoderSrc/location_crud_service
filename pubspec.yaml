@@ -1,6 +1,6 @@
 name: location_crud_service
 description: "A lightweight Dart service to update Firestore documents with the user's current location using GeoFirePoint, ideal for location-based Flutter apps."
-version: 0.0.7
+version: 0.0.8
 homepage: https://github.com/GenieCoderSrc/location_crud_service
 repository: https://github.com/GenieCoderSrc/location_crud_service
 issue_tracker: https://github.com/GenieCoderSrc/location_crud_service/issues
@@ -19,7 +19,7 @@ dependencies:
   i_tdd: ^0.0.5
   navigation_without_context: ^0.0.5
   get_it_di_global_variable: ^0.0.8
-  location_reader: ^0.0.9
+  location_reader: ^0.0.10
   geo_lat_lon: ^0.0.7
 
 

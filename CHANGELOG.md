@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.0.8
+
+### Dec 24, 2026
+
+### ✨ Updated
+
+- Updated `location_reader` to 0.0.10
+
 ## 0.0.7
 
 ### Sep 30, 2026
