@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.0.9
+
+### Dec 26, 2026
+
+### ✨ Updated
+
+- Updated `i_tdd` to `^0.0.6`.
+- Updated `location_reader` to `^0.0.11`.
+
 ## 0.0.8
 
 ### Dec 24, 2026
