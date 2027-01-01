@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.0.12
+
+### Jan 1, 2027
+
+### ✨ Updated
+
+- Updated `firestore_db_impl` to `^0.0.11`.
+- Updated `location_reader` to `^0.0.14`.
+
 ## 0.0.11
 
 ### Dec 27, 2026
